@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "repository": {
+    "name": "Spring-JWT",
+    "url": "https://github.com/mkokol-cc/Spring-JWT",
+    "visibility": "PUBLIC",
+    "type": "backend",
+    "status": "inactivo",
+    "is_demo": false,
+    "created_at": "2024-04-11",
+    "last_activity": "2024-04-11",
+    "default_branch": "master"
+  },
+  "technical": {
+    "languages": [
+      "Java"
+    ],
+    "frameworks": [
+      "Spring Boot (Maven)",
+      "Spring Data JPA",
+      "Spring Security",
+      "Spring Web"
+    ],
+    "libraries": [
+      "Bean Validation (Jakarta Validation)",
+      "JJWT"
+    ],
+    "databases": [
+      "H2",
+      "PostgreSQL"
+    ],
+    "architecture": [
+      "Capa de controladores (Spring MVC/REST)",
+      "Capa de repositorios (Spring Data)",
+      "Capa de servicios",
+      "Configuración de seguridad Spring Security",
+      "Modelo de entidades JPA"
+    ],
+    "integrations": [],
+    "infrastructure": [],
+    "testing_tools": [
+      "Pruebas Java (src/test)"
+    ],
+    "capabilities": [
+      "API REST",
+      "Autenticación JWT",
+      "Filtro JWT por request",
+      "Hashing de contraseñas",
+      "Persistencia ORM (JPA/Hibernate)",
+      "Seguridad aplicativa"
+    ]
+  },
+  "functional": {
+    "domain": "autenticación/seguridad",
+    "main_objective": "Implementation of JWT with Spring Boot 3.2.4 and Spring Framework 6.1.5",
+    "implemented_features": [
+      "Exposición de endpoints REST (evidencia: 11 mapeos detectados)",
+      "Capa de controladores backend (4 archivos)",
+      "Capa/servicios de lógica de negocio (3 archivos detectados)",
+      "Modelado de entidades persistentes (3 entidades detectadas)",
+      "Mecanismos de autenticación/autorización (indicios en código/config)",
+      "Presencia de pruebas automatizadas (1 archivos de test/spec)",
+      "Manejo de archivos/uploads (indicio)"
+    ],
+    "partial_features": [
+      "Pipeline CI/CD"
+    ],
+    "planned_features": []
+  },
+  "evaluation": {
+    "technical_complexity": 6,
+    "implementation_depth": 7,
+    "technical_quality": 6,
+    "professional_relevance": 7,
+    "portfolio_potential": 8,
+    "documentation_quality": 4,
+    "confidence": 8
+  },
+  "professional_profiles": [
+    "Backend Developer",
+    "Java Developer",
+    "QA Automation (básico)"
+  ],
+  "limitations": [
+    "README ausente o mínimo: reduce contexto funcional declarativo.",
+    "No se observó configuración de CI/CD en los archivos inspeccionados."
+  ],
+  "analysis": {
+    "date": "2026-12-09",
+    "version": 1,
+    "completeness": "alta (cobertura amplia de archivos clave)",
+    "files_inspected": 30,
+    "files_total": 31
+  }
+}
